@@ -6,7 +6,7 @@ Techne is a cozy, themeable notebook app for collecting ideas in books and loose
 
 ### Pink Glow
 
-![Techne in the Pink Glow theme](docs/screenshots/home-pink-glow.png)
+![Techne in the Pink Glow theme](docs/screenshots/home-pink-glow-cropped.png)
 
 ### Gothic Vampire
 
